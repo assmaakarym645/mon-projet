@@ -217,7 +217,6 @@ export default function Login() {
               fontSize: 11
             }}
           >
-            💡 Démo : admin / admin123
           </span>
 
         </div>
